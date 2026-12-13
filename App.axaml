@@ -1,0 +1,18 @@
+<Application xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="OboiApp.App"
+             RequestedThemeVariant="Light">
+    <Application.Styles>
+        <FluentTheme />
+        
+        <!-- Этот стиль не дает кнопкам становится белыми при наведении -->
+        <Style Selector="Button:pointerover /template/ ContentPresenter">
+            <Setter Property="Background" Value="#3D7D45" />
+            <Setter Property="BorderBrush" Value="#3D7D45" />
+        </Style>
+        <Style Selector="Button:pressed /template/ ContentPresenter">
+            <Setter Property="Background" Value="#1B3D20" />
+            <Setter Property="BorderBrush" Value="#1B3D20" />
+        </Style>
+    </Application.Styles>
+</Application>
